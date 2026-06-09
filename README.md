@@ -55,8 +55,9 @@ I'm a Computer Science student from India with a growing interest in **Full Stac
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/amalskrishna/amalskrishna/stats-output/stats.svg" height="160" alt="GitHub Stats" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/amalskrishna/amalskrishna/languages-output/languages.svg" height="160" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=amalskrishna&show_icons=true&theme=default" height="160" />
+  &nbsp;&nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amalskrishna&layout=compact" height="160" />
 </p>
 
 ---
