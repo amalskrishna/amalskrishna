@@ -34,15 +34,19 @@
   <tr>
     <td>
       <p>
+        <br>
         Computer Science student from India, interested in <b>Full Stack Development</b> and <b>AI/ML</b>. I learn by building projects that solve real problems, and I'm currently sharpening my web skills while exploring local AI.
+        <br>
       </p>
     </td>
   </tr>
   <tr>
     <td>
       <p>
+        <br>
         <b>Building:</b> Chukipiee, a voice AI companion for Windows<br>
         <b>Exploring:</b> Qwen with Ollama · Browser automation · faster-whisper
+        <br>
       </p>
     </td>
   </tr>
@@ -60,7 +64,7 @@
       <b>PROGRAMMING LANGUAGES</b>
     </td>
     <td align="center">
-      <a href="https://www.python.org/" target="_blank" style="text-decoration: none;">
+      <a href="https://www.python.org/" target="_blank" style="display:block;">
         <img src="https://skillicons.dev/icons?i=python" height="40" alt="Python" title="Python" />
       </a>
       <a href="https://en.cppreference.com/w/c" target="_blank" style="text-decoration: none;">
@@ -172,7 +176,7 @@
 </table>
 
 <p align="center">
-  <i>More projects in progress. The signal keeps moving.</i>
+  <i>More projects in progress.</i>
 </p>
 
 <!-- END OF SECTION 04 -->
