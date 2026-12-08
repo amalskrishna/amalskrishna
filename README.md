@@ -1,7 +1,8 @@
 
-<table width="100%" bgcolor="#080D19">
+<!-- CLICKABLE SOCIAL HEADER -->
+<table border="0" cellpadding="0" cellspacing="0" width="100%" bgcolor="#080D19">
   <tr>
-    <td>
+    <td align="left" style="border: 0; padding: 14px 20px 10px;">
       <a href="https://github.com/amalskrishna">
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="22" height="22" alt="GitHub"/>
       </a>&nbsp;&nbsp;
@@ -19,9 +20,8 @@
       </a>
     </td>
   </tr>
-  <tr>
-    <td>
-      <img src="./assets/hero.svg" width="100%" alt="Amal S Krishna - Developer Profile"/>
-    </td>
-  </tr>
 </table>
+
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Developer Profile"/>
+</p>
