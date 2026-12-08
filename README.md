@@ -157,69 +157,26 @@
 
 <table width="100%">
   <tr>
-    <!-- PROJECT 01 -->
-    <td width="50%" valign="top">
-      <h4>01. STEALIT</h4>
-      <p>
-        A game discovery platform that brings together free games
-        and limited-time giveaways from platforms like Steam and
-        the Epic Games Store, helping players find and claim offers
-        before they expire.
-      </p>
-      <p><b>TECH STACK</b></p>
-      <p align="left">
-        <img src="https://skillicons.dev/icons?i=html,css,js" height="35" alt="HTML, CSS and JavaScript" title="HTML, CSS and JavaScript"/>
-      </p>
-      <p>
-        <a href="https://github.com/amalskrishna/STEALIT">↗ Repository</a>
-        &nbsp; | &nbsp;
-        <a href="https://stealit-steel.vercel.app/">↗ Live Demo</a>
-      </p>
+    <td width="33%" valign="top">
+      <p><a href="https://github.com/amalskrishna/STEALIT"><b>STEALIT</b></a></p>
+      <p>Find free games and limited-time giveaways before they expire.</p>
+      <p><sub>JavaScript · ⭐ 0</sub></p>
     </td>
-
-    <!-- PROJECT 02 -->
-    <td width="50%" valign="top">
-      <h4>02. GUESS THE MOVIE</h4>
-      <p>
-        Pick a timestamp, get a screenshot from a randomly
-        selected movie, and guess the title from the scene.
-      </p>
-      <p><b>TECH STACK</b></p>
-      <p align="left">
-        <img src="https://skillicons.dev/icons?i=nodejs,express,js" height="35" alt="Node.js, Express and JavaScript" title="Node.js, Express and JavaScript"/>
-      </p>
-      <p>
-        <a href="https://github.com/amalskrishna/guess-the-movie">↗ Repository</a>
-      </p>
+    <td width="33%" valign="top">
+      <p><a href="https://github.com/amalskrishna/guess-the-movie"><b>guess-the-movie</b></a></p>
+      <p>Guess a random movie from a screenshot at your chosen timestamp.</p>
+      <p><sub>JavaScript · ⭐ 0</sub></p>
     </td>
-  </tr>
-
-  <!-- PROJECT 03 -->
-  <tr>
-    <td colspan="2" valign="top">
-      <h4>03. AIR QUALITY MONITOR</h4>
-      <p>
-        An embedded air-quality detection prototype built around
-        the STM32 Blue Pill and MQ-135 gas sensor. It classifies
-        sensor readings into LOW, MODERATE and HIGH levels,
-        displaying the status on a 16×2 I²C LCD and indicating
-        alerts through three LEDs. Includes a demonstration mode
-        to simulate all three states.
-      </p>
-      <p><b>TECH STACK</b></p>
-      <p align="left">
-        <img src="https://skillicons.dev/icons?i=arduino,cpp" height="35" alt="Arduino and C++" title="Arduino and C++"/>
-      </p>
-      <p><code>STM32 Blue Pill</code> <code>MQ-135</code> <code>16×2 I²C LCD</code></p>
-      <p>
-        <a href="https://github.com/amalskrishna/Air_Quality_Detector">↗ Repository</a>
-      </p>
+    <td width="33%" valign="top">
+      <p><a href="https://github.com/amalskrishna/Air_Quality_Detector"><b>Air_Quality_Detector</b></a></p>
+      <p>An STM32 and MQ-135 air quality detection prototype.</p>
+      <p><sub>C++ · ⭐ 0</sub></p>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <i>More projects in progress.</i>
+  <i>More projects in progress. The signal keeps moving.</i>
 </p>
 
 <!-- END OF SECTION 04 -->
