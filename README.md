@@ -1,25 +1,5 @@
 
-
-<p align="left">
-  <span style="color: #B0B8C8; vertical-align: middle; display: inline-block; line-height: 24px;"><b>Socials:</b></span>
-  &nbsp;&nbsp;
-  <a href="https://github.com/amalskrishna" style="text-decoration: none; border: 0;">
-    <img src="assets/socials/github-original.svg" width="22" height="22" alt="GitHub" style="vertical-align: middle; border: 0; display: inline-block;"/>
-  </a>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/amalskrishna" style="text-decoration: none; border: 0;">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="22" height="22" alt="LinkedIn" style="vertical-align: middle; border: 0; display: inline-block;"/>
-  </a>&nbsp;&nbsp;
-  <a href="https://instagram.com/kr_ishna_aml" style="text-decoration: none; border: 0;">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="22" height="22" alt="Instagram" style="vertical-align: middle; border: 0; display: inline-block;"/>
-  </a>&nbsp;&nbsp;
-  <a href="mailto:amalskrishna06@gmail.com" style="text-decoration: none; border: 0;">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="22" height="22" alt="Email" style="vertical-align: middle; border: 0; display: inline-block;"/>
-  </a>&nbsp;&nbsp;
-  <a href="https://stealit-steel.vercel.app/" style="text-decoration: none; border: 0;">
-    <img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/globe.svg" width="22" height="22" alt="Portfolio" style="vertical-align: middle; border: 0; display: inline-block;"/>
-  </a>
-</p>
-
+  Socials: &nbsp;&nbsp; [![Github](assets/socials/github-original.svg)](https://github.com/amalskrishna) &nbsp;&nbsp; [![LinkedIn](assets/socials/link.svg)](https://www.linkedin.com/in/amalskrishna) &nbsp;&nbsp; [![Instagram](assets/socials/insta.svg)](https://instagram.com/kr_ishna_aml) &nbsp;&nbsp; [![Email](assets/socials/email.svg)](mailto:amalskrishna06@gmail.com) &nbsp;&nbsp; [![Portfolio](assets/socials/peng.png)](https://stealit-steel.vercel.app/)
 
 <p align="center">
   <picture>
@@ -36,7 +16,7 @@
       <p>
         <br>
         Computer Science student from India, interested in <b>Full Stack Development</b> and <b>AI/ML</b>. I learn by building projects that solve real problems, and I'm currently sharpening my web skills while exploring local AI.
-        <br>
+        <br><br>
       </p>
     </td>
   </tr>
@@ -46,7 +26,7 @@
         <br>
         <b>Building:</b> Chukipiee, a voice AI companion for Windows<br>
         <b>Exploring:</b> Qwen with Ollama · Browser automation · faster-whisper
-        <br>
+        <br><br>
       </p>
     </td>
   </tr>
