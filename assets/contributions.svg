@@ -54,7 +54,7 @@
           rx="12" fill="#0d1117" stroke="#30363d"/>
 
     <text x="24" y="27" fill="#e6edf3" font-size="15" font-weight="bold">
-        409 contributions in the last year
+        408 contributions in the last year
     </text>
 
     <text x="48" y="49" fill="#8b949e" font-size="11">Dec</text>
@@ -256,7 +256,7 @@
 <rect class="cell" x="423" y="139" width="11" height="11" rx="2.5" fill="#161b22" style="animation-delay: 0.925s"><title>2026-06-06: 0 contributions</title></rect>
 <rect class="cell" x="423" y="154" width="11" height="11" rx="2.5" fill="#161b22" style="animation-delay: 0.970s"><title>2026-06-07: 0 contributions</title></rect>
 <rect class="cell twinkle" x="438" y="64" width="11" height="11" rx="2.5" fill="#7ef9c9" style="animation-delay: 0.728s, 2.858s; animation-duration: 0.5s, 3.007s"><title>2026-06-08: 15 contributions</title></rect>
-<rect class="cell" x="438" y="79" width="11" height="11" rx="2.5" fill="#136f72" style="animation-delay: 0.773s"><title>2026-06-09: 4 contributions</title></rect>
+<rect class="cell" x="438" y="79" width="11" height="11" rx="2.5" fill="#123c46" style="animation-delay: 0.773s"><title>2026-06-09: 3 contributions</title></rect>
 <rect class="cell twinkle" x="438" y="94" width="11" height="11" rx="2.5" fill="#7ef9c9" style="animation-delay: 0.818s, 2.676s; animation-duration: 0.5s, 2.025s"><title>2026-06-10: 10 contributions</title></rect>
 <rect class="cell twinkle" x="438" y="109" width="11" height="11" rx="2.5" fill="#7ef9c9" style="animation-delay: 0.863s, 5.078s; animation-duration: 0.5s, 2.565s"><title>2026-06-11: 14 contributions</title></rect>
 <rect class="cell" x="438" y="124" width="11" height="11" rx="2.5" fill="#136f72" style="animation-delay: 0.908s"><title>2026-06-12: 4 contributions</title></rect>
