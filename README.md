@@ -52,6 +52,105 @@
 <!-- END OF SECTION 02 -->
 
 
+<!-- 03. THE TOOLS BEHIND THE SIGNAL -->
+
+<h2>Tech Stack</h2>
+
+<table align="center">
+  <tr>
+    <td align="center" width="30%">
+      <b>PROGRAMMING LANGUAGES</b>
+    </td>
+    <td align="center">
+      <a href="https://www.python.org/" target="_blank">
+        <img src="https://skillicons.dev/icons?i=python" height="40" alt="Python" title="Python" />
+      </a>
+      <a href="https://en.cppreference.com/w/c" target="_blank">
+        <img src="https://skillicons.dev/icons?i=c" height="40" alt="C" title="C" />
+      </a>
+      <a href="https://www.java.com/" target="_blank">
+        <img src="https://skillicons.dev/icons?i=java" height="40" alt="Java" title="Java" />
+      </a>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <b>FRONTEND DEVELOPMENT</b>
+    </td>
+    <td align="center">
+      <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
+        <img src="https://skillicons.dev/icons?i=html" height="40" alt="HTML" title="HTML" />
+      </a>
+      <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
+        <img src="https://skillicons.dev/icons?i=css" height="40" alt="CSS" title="CSS" />
+      </a>
+      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
+        <img src="https://skillicons.dev/icons?i=js" height="40" alt="JavaScript" title="JavaScript" />
+      </a>
+      <a href="https://react.dev/" target="_blank">
+        <img src="https://skillicons.dev/icons?i=react" height="40" alt="React" title="React" />
+      </a>
+      <a href="https://nextjs.org/docs" target="_blank">
+        <img src="https://skillicons.dev/icons?i=nextjs" height="40" alt="Next.js" title="Next.js" />
+      </a>
+      <a href="https://tailwindcss.com/docs" target="_blank">
+        <img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="Tailwind CSS" title="Tailwind CSS" />
+      </a>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <b>DATABASES</b>
+    </td>
+    <td align="center">
+      <a href="https://dev.mysql.com/doc/" target="_blank">
+        <img src="https://skillicons.dev/icons?i=mysql" height="40" alt="MySQL" title="MySQL" />
+      </a>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <b>AI / MACHINE LEARNING</b>
+    </td>
+    <td align="center">
+      <a href="https://numpy.org/doc/" target="_blank">
+        <img src="https://skillicons.dev/icons?i=numpy" height="40" alt="NumPy" title="NumPy" />
+      </a>
+      <a href="https://pandas.pydata.org/docs/" target="_blank">
+        <img src="https://skillicons.dev/icons?i=pandas" height="40" alt="Pandas" title="Pandas" />
+      </a>
+      <a href="https://scikit-learn.org/stable/" target="_blank">
+        <img src="https://skillicons.dev/icons?i=sklearn" height="40" alt="Scikit-learn" title="Scikit-learn" />
+      </a>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <b>DEVELOPMENT TOOLS</b>
+    </td>
+    <td align="center">
+      <a href="https://git-scm.com/doc" target="_blank">
+        <img src="https://skillicons.dev/icons?i=git" height="40" alt="Git" title="Git" />
+      </a>
+      <a href="https://docs.github.com/" target="_blank">
+        <img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub" title="GitHub" />
+      </a>
+      <a href="https://code.visualstudio.com/docs" target="_blank">
+        <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="VS Code" title="VS Code" />
+      </a>
+      <a href="https://www.apachefriends.org/" target="_blank">
+        <img src="https://cdn.simpleicons.org/xampp/FB7A24" height="40" alt="XAMPP" title="XAMPP" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<!-- END OF SECTION 03 -->
+
 <p align="center">
   <picture>
     <img src="./assets/stats.svg" width="100%" alt="Developer Profile"/>
