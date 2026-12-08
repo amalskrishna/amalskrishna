@@ -2,6 +2,8 @@
 import os
 import json
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 from datetime import datetime, timedelta, timezone
 
 USERNAME = "amalskrishna"
@@ -19,9 +21,25 @@ HEADERS = {
     "X-GitHub-Api-Version": "2022-11-28"
 }
 
+retry_strategy = Retry(
+    total=5,
+    connect=5,
+    read=5,
+    status=5,
+    backoff_factor=1,
+    status_forcelist=[429, 500, 502, 503, 504],
+    allowed_methods=frozenset(["GET", "POST"]),
+    respect_retry_after_header=True
+)
+
+adapter = HTTPAdapter(max_retries=retry_strategy)
+
+SESSION = requests.Session()
+SESSION.headers.update(HEADERS)
+SESSION.mount("https://", adapter)
 
 def get_profile():
-    response = requests.get(
+    response = SESSION.get(
         f"{REST_URL}/user",
         headers=HEADERS,
         timeout=30
@@ -35,7 +53,7 @@ def get_repositories():
     page = 1
 
     while True:
-        response = requests.get(
+        response = SESSION.get(
             f"{REST_URL}/user/repos",
             headers=HEADERS,
             params={
@@ -88,7 +106,7 @@ def get_contributions():
         "to": end_date.isoformat()
     }
 
-    response = requests.post(
+    response = SESSION.post(
         GRAPHQL_URL,
         headers=HEADERS,
         json={

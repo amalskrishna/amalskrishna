@@ -27,6 +27,31 @@
     <img src="./assets/hero.svg" width="100%" alt="Developer Profile"/>
   </picture>
 </p>
+
+
+<!-- 02. IDENTITY -->
+<h2>About me</h2>
+<table align="center">
+  <tr>
+    <td>
+      <p>
+        Computer Science student from India, interested in <b>Full Stack Development</b> and <b>AI/ML</b>. I learn by building projects that solve real problems, and I'm currently sharpening my web skills while exploring local AI.
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <p>
+        <b>Building:</b> Chukipiee, a voice AI companion for Windows<br>
+        <b>Exploring:</b> Qwen with Ollama · Browser automation · faster-whisper
+      </p>
+    </td>
+  </tr>
+</table>
+
+<!-- END OF SECTION 02 -->
+
+
 <p align="center">
   <picture>
     <img src="./assets/stats.svg" width="100%" alt="Developer Profile"/>
