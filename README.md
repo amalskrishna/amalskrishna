@@ -1,26 +1,25 @@
 
-<!-- CLICKABLE SOCIAL HEADER -->
-<table border="0" cellpadding="0" cellspacing="0" width="100%" bgcolor="#080D19">
-  <tr>
-    <td align="left" style="border: 0; padding: 14px 20px 10px;">
-      <a href="https://github.com/amalskrishna">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="22" height="22" alt="GitHub"/>
-      </a>&nbsp;&nbsp;
-      <a href="https://www.linkedin.com/in/amalskrishna">
-        <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="22" height="22" alt="LinkedIn"/>
-      </a>&nbsp;&nbsp;
-      <a href="https://instagram.com/kr_ishna_aml">
-        <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="22" height="22" alt="Instagram"/>
-      </a>&nbsp;&nbsp;
-      <a href="mailto:amalskrishna06@gmail.com">
-        <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="22" height="22" alt="Email"/>
-      </a>&nbsp;&nbsp;
-      <a href="https://stealit-steel.vercel.app/">
-        <img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/globe.svg" width="22" height="22" alt="Portfolio"/>
-      </a>
-    </td>
-  </tr>
-</table>
+
+<p align="left">
+  <span style="color: #B0B8C8; vertical-align: middle; display: inline-block; line-height: 24px;"><b>Socials:</b></span>
+  &nbsp;&nbsp;
+  <a href="https://github.com/amalskrishna" style="text-decoration: none; border: 0;">
+    <img src="assets/socials/github-original.svg" width="22" height="22" alt="GitHub" style="vertical-align: middle; border: 0; display: inline-block;"/>
+  </a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/amalskrishna" style="text-decoration: none; border: 0;">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="22" height="22" alt="LinkedIn" style="vertical-align: middle; border: 0; display: inline-block;"/>
+  </a>&nbsp;&nbsp;
+  <a href="https://instagram.com/kr_ishna_aml" style="text-decoration: none; border: 0;">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="22" height="22" alt="Instagram" style="vertical-align: middle; border: 0; display: inline-block;"/>
+  </a>&nbsp;&nbsp;
+  <a href="mailto:amalskrishna06@gmail.com" style="text-decoration: none; border: 0;">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="22" height="22" alt="Email" style="vertical-align: middle; border: 0; display: inline-block;"/>
+  </a>&nbsp;&nbsp;
+  <a href="https://stealit-steel.vercel.app/" style="text-decoration: none; border: 0;">
+    <img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/globe.svg" width="22" height="22" alt="Portfolio" style="vertical-align: middle; border: 0; display: inline-block;"/>
+  </a>
+</p>
+
 
 <p align="center">
   <picture>
@@ -61,13 +60,13 @@
       <b>PROGRAMMING LANGUAGES</b>
     </td>
     <td align="center">
-      <a href="https://www.python.org/" target="_blank">
+      <a href="https://www.python.org/" target="_blank" style="text-decoration: none;">
         <img src="https://skillicons.dev/icons?i=python" height="40" alt="Python" title="Python" />
       </a>
-      <a href="https://en.cppreference.com/w/c" target="_blank">
+      <a href="https://en.cppreference.com/w/c" target="_blank" style="text-decoration: none;">
         <img src="https://skillicons.dev/icons?i=c" height="40" alt="C" title="C" />
       </a>
-      <a href="https://www.java.com/" target="_blank">
+      <a href="https://www.java.com/" target="_blank" style="text-decoration: none;">
         <img src="https://skillicons.dev/icons?i=java" height="40" alt="Java" title="Java" />
       </a>
     </td>
@@ -77,22 +76,22 @@
       <b>FRONTEND DEVELOPMENT</b>
     </td>
     <td align="center">
-      <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
+      <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" style="text-decoration: none;">
         <img src="https://skillicons.dev/icons?i=html" height="40" alt="HTML" title="HTML" />
       </a>
-      <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
+      <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" style="text-decoration: none;">
         <img src="https://skillicons.dev/icons?i=css" height="40" alt="CSS" title="CSS" />
       </a>
-      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
+      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" style="text-decoration: none;">
         <img src="https://skillicons.dev/icons?i=js" height="40" alt="JavaScript" title="JavaScript" />
       </a>
-      <a href="https://react.dev/" target="_blank">
+      <a href="https://react.dev/" target="_blank" style="text-decoration: none;">
         <img src="https://skillicons.dev/icons?i=react" height="40" alt="React" title="React" />
       </a>
-      <a href="https://nextjs.org/docs" target="_blank">
+      <a href="https://nextjs.org/docs" target="_blank" style="text-decoration: none;">
         <img src="https://skillicons.dev/icons?i=nextjs" height="40" alt="Next.js" title="Next.js" />
       </a>
-      <a href="https://tailwindcss.com/docs" target="_blank">
+      <a href="https://tailwindcss.com/docs" target="_blank" style="text-decoration: none;">
         <img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="Tailwind CSS" title="Tailwind CSS" />
       </a>
     </td>
@@ -103,7 +102,7 @@
       <b>DATABASES</b>
     </td>
     <td align="center">
-      <a href="https://dev.mysql.com/doc/" target="_blank">
+      <a href="https://dev.mysql.com/doc/" target="_blank" style="text-decoration: none;">
         <img src="https://skillicons.dev/icons?i=mysql" height="40" alt="MySQL" title="MySQL" />
       </a>
     </td>
@@ -114,13 +113,13 @@
       <b>AI / MACHINE LEARNING</b>
     </td>
     <td align="center">
-      <a href="https://numpy.org/doc/" target="_blank">
-        <img src="https://skillicons.dev/icons?i=numpy" height="40" alt="NumPy" title="NumPy" />
+      <a href="https://numpy.org/doc/" target="_blank" style="text-decoration: none;">
+        <img src="assets/socials/numpylogo.svg" height="40" alt="NumPy" title="NumPy" />
       </a>
-      <a href="https://pandas.pydata.org/docs/" target="_blank">
-        <img src="https://skillicons.dev/icons?i=pandas" height="40" alt="Pandas" title="Pandas" />
+      <a href="https://pandas.pydata.org/docs/" target="_blank" style="text-decoration: none;">
+        <img src="assets/socials/pandas_white.svg" height="40" alt="Pandas" title="Pandas" />
       </a>
-      <a href="https://scikit-learn.org/stable/" target="_blank">
+      <a href="https://scikit-learn.org/stable/" target="_blank" style="text-decoration: none;">
         <img src="https://skillicons.dev/icons?i=sklearn" height="40" alt="Scikit-learn" title="Scikit-learn" />
       </a>
     </td>
@@ -131,16 +130,16 @@
       <b>DEVELOPMENT TOOLS</b>
     </td>
     <td align="center">
-      <a href="https://git-scm.com/doc" target="_blank">
+      <a href="https://git-scm.com/doc" target="_blank" style="text-decoration: none;">
         <img src="https://skillicons.dev/icons?i=git" height="40" alt="Git" title="Git" />
       </a>
-      <a href="https://docs.github.com/" target="_blank">
+      <a href="https://docs.github.com/" target="_blank" style="text-decoration: none;">
         <img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub" title="GitHub" />
       </a>
-      <a href="https://code.visualstudio.com/docs" target="_blank">
+      <a href="https://code.visualstudio.com/docs" target="_blank" style="text-decoration: none;">
         <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="VS Code" title="VS Code" />
       </a>
-      <a href="https://www.apachefriends.org/" target="_blank">
+      <a href="https://www.apachefriends.org/" target="_blank" style="text-decoration: none;">
         <img src="https://cdn.simpleicons.org/xampp/FB7A24" height="40" alt="XAMPP" title="XAMPP" />
       </a>
     </td>
@@ -151,10 +150,7 @@
 
 <!-- 04. BUILT, SHIPPED, SHARED -->
 
-<h2 align="center">04. BUILT, SHIPPED, SHARED</h2>
-
-<h3 align="center">FEATURED PROJECTS</h3>
-
+<h2>FEATURED PROJECTS</h2>
 <table width="100%">
   <tr>
     <td width="33%" valign="top">
@@ -181,11 +177,7 @@
 
 <!-- END OF SECTION 04 -->
 
-<p align="center">
-  <picture>
-    <img src="./assets/stats.svg" width="100%" alt="Developer Profile"/>
-  </picture>
-</p>
+
 <p align="center">
   <picture>
     <img src="./assets/streak.svg" width="100%" alt="Developer Profile"/>
@@ -194,5 +186,11 @@
 <p align="center">
   <picture>
     <img src="./assets/contributions.svg" width="100%" alt="Developer Profile"/>
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <img src="./assets/stats.svg" width="100%" alt="Developer Profile"/>
   </picture>
 </p>
