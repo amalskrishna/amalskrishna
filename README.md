@@ -1,87 +1,27 @@
 
-<!-- SOCIAL LINKS -->
-<p align="left">
-  <a href="https://github.com/amalskrishna">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="22" height="22" alt="GitHub"/>
-  </a>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/amalskrishna">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="22" height="22" alt="LinkedIn"/>
-  </a>&nbsp;&nbsp;
-  <a href="https://instagram.com/kr_ishna_aml">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="22" height="22" alt="Instagram"/>
-  </a>&nbsp;&nbsp;
-  <a href="mailto:amalskrishna06@gmail.com">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="22" height="22" alt="Email"/>
-  </a>&nbsp;&nbsp;
-  <a href="https://stealit-steel.vercel.app/">
-    <img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/globe.svg" width="22" height="22" alt="Portfolio"/>
-  </a>
-</p>
-
-<!-- ANIMATED HERO -->
-<p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Amal S Krishna - Developer Profile"/>
-</p>
-
----
-
-
-## 🙋 About Me
-
-<img align="right" height="180" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExdDY1N2d0YXdwMDdvcHk5bm0zdTdhMmsxb3NudHo0ZXJnMXQzZHNpciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/KRLzLa9eac6wYLXu6A/giphy.gif" />
-
-I'm a Computer Science student from India with a growing interest in **Full Stack Development** and **AI/ML**. I enjoy building projects that solve real-world problems and am currently focused on strengthening my web development skills through hands-on practice.
-
-- 🎓 Pursuing BTech in Computer Science
-- 🌱 Currently strengthening my Web Development fundamentals
-- 🔨 Building projects to sharpen problem-solving skills
-- 🚀 Exploring modern development tools and workflows
-
-<br clear="right"/>
-
----
-
-## 🛠️ Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| **NeoGauge** | IoT-based smart LPG gas regulator — monitors gas levels and improves household safety | System Design, IoT Research, Technical Report |
-| **Quiz Application** | Web-based quiz platform with multiple categories and score tracking | HTML, CSS, JavaScript |
-| **Restaurant Website** | Multi-page restaurant website built to practice web design concepts | HTML, CSS |
-
----
-
-## 💻 Tech Stack
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML5" title="HTML5" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS3" title="CSS3" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" title="Python" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="Java" title="Java" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="MySQL" title="MySQL" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git" title="Git" />
-</p>
-
----
-
-## 📊 GitHub Stats
-
----
-
-## 🌱 Currently Learning
-
-<img align="left" height="150" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWE4NjB0eHQzZDJ0bGE0NjlpZmNld2JiZmZmenhoNWlvM3BrbmJiaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/iMlxBLNcvorRCMyNoi/giphy.gif" />
-
-- 🌐 Advanced HTML, CSS & JavaScript patterns
-- ⚛️ React and modern frontend frameworks
-- 🛠️ Git, GitHub & developer workflows
-- 🤖 Foundations of AI/ML
-
-<br clear="left"/>
-
----
-
-<p align="center">
-  <i>Thanks for visiting! Feel free to reach out — I'm always open to connecting and collaborating.</i>
-</p>
+<table width="100%" bgcolor="#080D19">
+  <tr>
+    <td>
+      <a href="https://github.com/amalskrishna">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="22" height="22" alt="GitHub"/>
+      </a>&nbsp;&nbsp;
+      <a href="https://www.linkedin.com/in/amalskrishna">
+        <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="22" height="22" alt="LinkedIn"/>
+      </a>&nbsp;&nbsp;
+      <a href="https://instagram.com/kr_ishna_aml">
+        <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="22" height="22" alt="Instagram"/>
+      </a>&nbsp;&nbsp;
+      <a href="mailto:amalskrishna06@gmail.com">
+        <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="22" height="22" alt="Email"/>
+      </a>&nbsp;&nbsp;
+      <a href="https://stealit-steel.vercel.app/">
+        <img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/globe.svg" width="22" height="22" alt="Portfolio"/>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="./assets/hero.svg" width="100%" alt="Amal S Krishna - Developer Profile"/>
+    </td>
+  </tr>
+</table>
