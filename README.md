@@ -64,9 +64,9 @@
       <b>PROGRAMMING LANGUAGES</b>
     </td>
     <td align="center">
-      <a href="https://www.python.org/" target="_blank" style="display:block;">
+<!--      <a href="https://www.python.org/" target="_blank" style="display:block;"> -->
         <img src="https://skillicons.dev/icons?i=python" height="40" alt="Python" title="Python" />
-      </a>
+<!--      </a> -->
       <a href="https://en.cppreference.com/w/c" target="_blank" style="text-decoration: none;">
         <img src="https://skillicons.dev/icons?i=c" height="40" alt="C" title="C" />
       </a>
