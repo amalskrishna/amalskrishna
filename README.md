@@ -27,3 +27,18 @@
     <img src="./assets/hero.svg" width="100%" alt="Developer Profile"/>
   </picture>
 </p>
+<p align="center">
+  <picture>
+    <img src="./assets/stats.svg" width="100%" alt="Developer Profile"/>
+  </picture>
+</p>
+<p align="center">
+  <picture>
+    <img src="./assets/streak.svg" width="100%" alt="Developer Profile"/>
+  </picture>
+</p>
+<p align="center">
+  <picture>
+    <img src="./assets/contributions.svg" width="100%" alt="Developer Profile"/>
+  </picture>
+</p>
